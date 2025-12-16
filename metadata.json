@@ -1,0 +1,5 @@
+{
+  "name": "创意工坊：编辑与动画",
+  "description": "基于 Gemini 2.5 Flash 和 Veo 的强大创意套件。使用文字指令编辑图片，或将静态照片转化为生动的视频。",
+  "requestFramePermissions": []
+}
